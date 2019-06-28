@@ -8,4 +8,4 @@ de_GWD wiki!
 
 * [Debain9 更换 镜像源](https://github.com/gwdburst/de_GWD/wiki/Debain9-%E6%9B%B4%E6%8D%A2-%E9%95%9C%E5%83%8F%E6%BA%90)
 
-* [小内存增加 run systemd 空间，以安装service](https://github.com/gwdburst/de_GWD/wiki/%E5%B0%8F%E5%86%85%E5%AD%98%E5%A2%9E%E5%8A%A0-run-systemd%E7%A9%BA%E9%97%B4%EF%BC%8C%E4%BB%A5%E5%AE%89%E8%A3%85service)
+* [小内存增加 run systemd 空间，以安装service](https://github.com/gwdburst/de_GWD/wiki/%E5%B0%8F%E5%86%85%E5%AD%98%E5%A2%9E%E5%8A%A0-run-systemd-%E7%A9%BA%E9%97%B4%EF%BC%8C%E4%BB%A5%E5%AE%89%E8%A3%85service)
