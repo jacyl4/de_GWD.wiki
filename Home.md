@@ -5,3 +5,5 @@ de_GWD wiki!
 * [重装vps debian9 通过vnc 网络重装](https://github.com/gwdburst/de_GWD/wiki/%E9%87%8D%E8%A3%85vps-debian9-%E9%80%9A%E8%BF%87vnc-%E7%BD%91%E7%BB%9C%E9%87%8D%E8%A3%85)
 
 * [开启root用户 密码登录](https://github.com/gwdburst/de_GWD/wiki/%E5%BC%80%E5%90%AFroot%E7%94%A8%E6%88%B7-%E5%AF%86%E7%A0%81%E7%99%BB%E5%BD%95)
+
+* [Debain9 更换 镜像源](https://github.com/gwdburst/de_GWD/wiki/Debain9-%E6%9B%B4%E6%8D%A2-%E9%95%9C%E5%83%8F%E6%BA%90)
