@@ -15,6 +15,7 @@ bash <(wget --no-check-certificate -qO- 'https://moeclub.org/attachment/LinuxShe
 --ip-gate 10.10.10.1
 ```
 4. 默认密码及改密码
+
 MoeClub.org
 ```
 passwd root
