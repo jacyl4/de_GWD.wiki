@@ -1,3 +1,6 @@
+Debian 9 = stretch
+Debian 10 = buster
+
 1. 装依赖组件
 ```
 apt-get install -y xz-utils openssl gawk file
