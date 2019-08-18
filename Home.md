@@ -1,8 +1,8 @@
 de_GWD wiki!
 
-* [重装vps debian10 dd 命令行 正确用法](https://github.com/gwdburst/de_GWD/wiki/%E9%87%8D%E8%A3%85vps-debian10-dd-%E5%91%BD%E4%BB%A4%E8%A1%8C-%E6%AD%A3%E7%A1%AE%E7%94%A8%E6%B3%95)
+* [重装vps debian 通过dd 命令行 方式 正确用法](https://github.com/gwdburst/de_GWD/wiki/%E9%87%8D%E8%A3%85vps-debian-%E9%80%9A%E8%BF%87dd-%E5%91%BD%E4%BB%A4%E8%A1%8C-%E6%96%B9%E5%BC%8F-%E6%AD%A3%E7%A1%AE%E7%94%A8%E6%B3%95)
 
-* [重装vps debian10 通过 vnc 网络重装](https://github.com/gwdburst/de_GWD/wiki/%E9%87%8D%E8%A3%85-vps-debian10-%E9%80%9A%E8%BF%87-vnc-%E7%BD%91%E7%BB%9C%E9%87%8D%E8%A3%85)
+* [重装vps debian 通过 vnc 网络重装](https://github.com/gwdburst/de_GWD/wiki/%E9%87%8D%E8%A3%85-vps-debian-%E9%80%9A%E8%BF%87-vnc-%E7%BD%91%E7%BB%9C%E9%87%8D%E8%A3%85)
 
 * [开启 root 用户 密码登录](https://github.com/gwdburst/de_GWD/wiki/%E5%BC%80%E5%90%AF-root-%E7%94%A8%E6%88%B7-%E5%AF%86%E7%A0%81%E7%99%BB%E5%BD%95)
 
