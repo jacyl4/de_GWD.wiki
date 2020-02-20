@@ -13,14 +13,18 @@ cat /etc/network/interfaces
 ```
 3. 修改好ip整段丢进终端运行
 ```
-bash <(wget --no-check-certificate -qO- 'https://moeclub.org/attachment/LinuxShell/InstallNET.sh') -d buster -v amd64 -a \
+wget --no-check-certificate -c http://moeclub.org/attachment/LinuxShell/InstallNET.sh
+sed -i 's/8.8.8.8/1.1.1.1/g' InstallNET.sh
+bash InstallNET.sh -d 9 -v amd64 -a \
+-p amin \
+--mirror "http://deb.debian.org/debian/debian" \
 --ip-addr 10.10.10.10 \
 --ip-mask 255.255.255.0 \
 --ip-gate 10.10.10.1
-```
-4. 默认密码及改密码
 
-MoeClub.org
 ```
-passwd root
-```
+注：
+第一行，下脚本
+第二行，改dns为1.1.1.1
+第四行，改root预设密码为admin
+第五行，改镜像源
