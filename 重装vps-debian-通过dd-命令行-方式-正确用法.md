@@ -24,7 +24,11 @@ bash InstallNET.sh -d 9 -v amd64 -a \
 
 ```
 注：
+
 第一行，下脚本
+
 第二行，改dns为1.1.1.1
+
 第四行，改root预设密码为admin
+
 第五行，改镜像源
