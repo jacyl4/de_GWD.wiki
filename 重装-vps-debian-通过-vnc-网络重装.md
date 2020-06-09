@@ -1,6 +1,5 @@
-Debian 9 = stretch
-
 Debian 10 = buster
+Debian 9 = stretch
 
 1. ssh登入vps 输入如下指令，下载两个文件
 ```
